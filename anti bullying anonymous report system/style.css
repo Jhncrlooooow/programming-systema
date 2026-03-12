@@ -1,0 +1,18 @@
+body{font-family:Arial;margin:0;background:#f4f6f9;color:#333;}
+header{background:#1e3a5f;color:white;padding:20px;text-align:center;}
+nav{background:#2c4a70;text-align:center;padding:10px;}
+nav button{margin:5px;padding:10px 20px;border:none;background:#e74c3c;color:white;border-radius:5px;cursor:pointer;}
+nav button:hover{background:#c0392b;}
+.container{width:70%;margin:30px auto;background:white;padding:25px;border-radius:8px;box-shadow:0 0 10px rgba(0,0,0,0.1);}
+.hidden{display:none;}
+input,select,textarea{width:100%;padding:10px;margin:8px 0;border:1px solid #ccc;border-radius:5px;}
+button{background:#27ae60;color:white;padding:10px;border:none;border-radius:5px;cursor:pointer;}
+button:hover{background:#219150;}
+.success{background:#d4edda;padding:10px;border-radius:5px;margin-top:10px;}
+.report{border:1px solid #ddd;padding:15px;margin-top:10px;border-radius:5px;background:#fafafa;}
+.stats{display:flex;gap:20px;margin-bottom:20px;}
+.card{flex:1;background:#3498db;color:white;padding:20px;border-radius:6px;text-align:center;}
+.dark-mode{background:#121212;color:#ddd;}
+.dark-mode .container{background:#1e1e1e;}
+.dark-mode input, .dark-mode select, .dark-mode textarea{background:#333;color:#fff;border:1px solid #555;}
+.dark-mode button{background:#27ae60;color:white;}

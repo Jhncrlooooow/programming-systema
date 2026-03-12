@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Anti-Bullying Anonymous Report System V4</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+<header>
+<h1>Anti-Bullying Anonymous Report System</h1>
+<p>Safe • Confidential • Anonymous Reporting</p>
+</header>
+
+<nav>
+<button onclick="toggleDarkMode()">Toggle Dark Mode</button>
+</nav>
+
+<!-- REPORT FORM -->
+<section id="reportPage" class="container">
+<h2>Submit Anonymous Report</h2>
+<form id="reportForm">
+<label>Type of Bullying</label>
+<select id="type" required>
+<option value="">Select</option>
+<option>Physical</option>
+<option>Verbal</option>
+<option>Cyber</option>
+<option>Social</option>
+<option>Other</option>
+</select>
+
+<label>Location</label>
+<input type="text" id="location" required>
+
+<label>Date</label>
+<input type="date" id="date" required>
+
+<label>Description</label>
+<textarea id="desc" rows="5" required></textarea>
+
+<label>Upload Evidence</label>
+<input type="file" id="evidence">
+
+<button type="submit">Submit Report</button>
+</form>
+<div id="successBox"></div>
+</section>
+
+<!-- TRACK REPORT -->
+<section id="trackPage" class="container hidden">
+<h2>Track Your Report</h2>
+<input type="text" id="trackID" placeholder="Enter Report ID">
+<button onclick="trackReport()">Search</button>
+<div id="trackResult"></div>
+</section>
+
+<!-- ADMIN DASHBOARD -->
+<section id="adminPage" class="container hidden">
+<h2>Admin Dashboard</h2>
+<div class="stats">
+<div class="card"><h3>Total Reports</h3><p id="totalReports">0</p></div>
+<div class="card"><h3>Pending</h3><p id="pendingReports">0</p></div>
+<div class="card"><h3>Resolved</h3><p id="resolvedReports">0</p></div>
+</div>
+
+<label>Search Reports</label>
+<input type="text" id="adminSearch" placeholder="Search by ID or Type">
+<button onclick="loadReports()">Search</button>
+
+<button onclick="loadReports()">Load Reports</button>
+<div id="adminReports"></div>
+
+<h3>Reports Chart</h3>
+<canvas id="reportsChart"></canvas>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
